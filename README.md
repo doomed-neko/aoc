@@ -1,3 +1,3 @@
-# [Advent Of Code](https://adventofcode.com/) solutions (in rust)
+# [Advent Of Code 2026](https://adventofcode.com/2026) solutions (in rust)
 
-files are found in `src/bin`
+Files are found in `src/bin`
